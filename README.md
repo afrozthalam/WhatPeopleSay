@@ -67,4 +67,4 @@ This project contains a `render.yaml` file. You can deploy it instantly:
 
 ## Credits
 Created by **Afroz Alam**
-* Email: [httppirate.protonmail.com](mailto:httppirate@protonmail.com)
+* **Contact Email**: [codefather.inbox@gmail.com](mailto:codefather.inbox@gmail.com)

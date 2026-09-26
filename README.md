@@ -67,4 +67,4 @@ This project contains a `render.yaml` file. You can deploy it instantly:
 
 ## Credits
 Created by **Afroz Alam**
-* **Contact Email**: [codefather.inbox@gmail.com](mailto:codefather.inbox@gmail.com)
+* **Contact Email**: [inbox.afrozalam@gmail.com](mailto:inbox.afrozalam@gmail.com)

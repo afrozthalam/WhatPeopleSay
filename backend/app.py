@@ -653,7 +653,7 @@ def summarize(req: SummarizeRequest):
     messages.append({"role": "user", "content": user_content})
 
     headers = {"Authorization": f"Bearer {GROQ_API_KEY}", "Content-Type": "application/json"}
-    body = {"model": "llama-3.3-70b-versatile", "messages": messages, "max_tokens": 900, "temperature": 0.0}
+    body = {"model": "qwen/qwen3.8-27b", "messages": messages, "max_tokens": 900, "temperature": 0.0}
 
     try:
         resp = requests.post(GROQ_API_URL, headers=headers, json=body, timeout=GROQ_TIMEOUT)

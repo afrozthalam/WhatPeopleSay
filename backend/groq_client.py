@@ -6,7 +6,7 @@ import requests
 GROQ_API_KEY = os.environ.get("GROQ_API_KEY")
 
 GROQ_ENDPOINT = "https://api.groq.com/openai/v1/chat/completions"
-GROQ_MODEL = "llama-3.3-70b-versatile"
+GROQ_MODEL = "qwen/qwen3.8-27b"
 
 if not GROQ_API_KEY:
     print("\n[FATAL] GROQ_API_KEY missing. Add it to compose.env or .env\n")
